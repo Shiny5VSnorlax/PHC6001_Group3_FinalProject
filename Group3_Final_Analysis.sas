@@ -3,7 +3,7 @@
    Use M:\ for data_folder if running with the original mapped drive.
    Set output_folder to an existing folder where SAS can write. */
 
-%let data_folder = C:\Users\59545\Downloads\PHC6001;
+%let data_folder = M:\PHC6001;
 %let output_folder = &data_folder;
 
 libname mydata "&data_folder";
